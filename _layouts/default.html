@@ -20,11 +20,9 @@
   <meta property="og:title" content="{% if page.title and page.title != '' and page.title != 'README' %}{{ page.title }} · {% endif %}{{ site.title }}">
   <meta property="og:description" content="{{ page.description | default: site.description | strip_html | escape }}">
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url | replace: 'index.html', '' }}">
-  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{ site.title }}">
   <meta name="twitter:description" content="{{ site.description | escape }}">
-  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png">
 
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
@@ -37,8 +35,7 @@
         "headline": "2026 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票自查手册",
         "description": "{{ site.description | escape }}",
         "inLanguage": "{{ page_lang }}",
-        "dateModified": "2026-12-02",
-        "image": "{{ site.url }}{{ site.baseurl }}/assets/01-zhihu-reimburse-3flow-flowchart.png",
+        "dateModified": "2026-12-19",
         "url": "{{ site.url }}{{ site.baseurl }}/",
         "author": {
           "@type": "Organization",
@@ -67,7 +64,7 @@
             "name": "国内采购 ChatGPT 应该选数电普票还是 3% 增值税专用发票？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "小规模纳税人、工作室及高校课题组零星报销可选数电普票；一般纳税人企业批量采购建议选择 3% 增值税专用发票以合法抵扣进项税，ChatGPT 20x 满 5 套起 ¥1,520/套含 3% 增值税专用发票。"
+              "text": "按单位报销需求选票，进项抵扣须符合税法规定。PayForGPT 国内数电普票票面税率 1%，专票票面税率 3%，含票实付金额另行报价（付款前书面确认抬头、类目与开票时间）。开票与客服微信 siuserxiaowei（小伟）。"
             }
           },
           {

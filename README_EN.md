@@ -11,7 +11,7 @@
 
 [简体中文](README.md) | [繁體中文](README_ZH-TW.md) | **English**
 
-[Corporate Procurement & 3% VAT Fapiao](https://payforgpt.com/qiye-caigou) · [China Fapiao Guide](https://payforgpt.com/chatgpt-invoice-reimbursement) · [3% VAT Deduction Calculator](https://payforgpt.com/qiye-caigou#procurement-calculator) · [Cross-Border Tax Compare](https://payforgpt.com/tools/cross-border-tax-compare) · [Bid & Acceptance Generator](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
+[Corporate procurement](https://payforgpt.com/qiye-caigou) · [University research purchases](https://payforgpt.com/lab) · [Invoicing](https://payforgpt.com/invoices)
 
 </div>
 
@@ -25,19 +25,13 @@ Finance teams at China subsidiaries (WFOEs), joint ventures, and universities ro
 2. **FX & Three-Document Mismatch**: Foreign currency conversion spreads create discrepancies between the USD receipt, credit card RMB statement, and OA reimbursement claim.
 3. **Missing Domestic Contract & Corporate Bank Trail**: General taxpayers and universities require **Three-Flow Consistency (三流合一)**—Contract Flow, Corporate Fund Flow, and Electronic VAT Invoice Flow under matching entity names.
 
-<p align="center">
-  <img src="assets/01-zhihu-reimburse-3flow-flowchart.png" alt="Overseas USD Receipt Rejection vs Mainland China Electronic VAT Fapiao Three-Flow Workflow" width="100%" />
-</p>
-<p align="center"><sub>Figure 1: Foreign USD receipt rejection path vs. compliant China electronic VAT fapiao Three-Flow workflow</sub></p>
+**Reconcile the contract, payment and invoice.** Check the supplier, payee, service period and tax-included total against the signed agreement. Attach proof of delivery.
 
 ---
 
 ## 2. Normal Electronic Fapiao vs. 3% VAT Special Fapiao
 
-<p align="center">
-  <img src="assets/02-zhihu-vat-normal-vs-special-matrix.png" alt="China Electronic VAT Normal Fapiao vs 3% Special Fapiao Selection Matrix" width="100%" />
-</p>
-<p align="center"><sub>Figure 2: Choosing between Mainland China Electronic VAT Normal Invoice (数电普票) and 3% VAT Special Invoice (3% 专票)</sub></p>
+For reimbursement alone, check whether your institution accepts a 1% general invoice. General VAT taxpayers seeking input credit can request a 3% special invoice and ask finance to verify eligibility.
 
 | Audit Layer | Business Goal | Recommended China Voucher | Key Finance Verification |
 | :--- | :--- | :--- | :--- |
@@ -57,10 +51,9 @@ Finance teams at China subsidiaries (WFOEs), joint ventures, and universities ro
 
 ## 4. Year-End Closing & Deep-Dive Guides in This Repository
 
-<p align="center">
-  <img src="assets/03-b2b-december-closing-timeline.png" alt="2026 December Year-End Closing Timeline for China AI Procurement" width="100%" />
-</p>
-<p align="center"><sub>Figure 3: Year-end closing timeline — reserve 3–5 business days before financial cutoff for corporate transfer and fapiao issuance</sub></p>
+> **NSFC grants.** [NSFC notice No. 764 of 2026](https://www.nsfc.gov.cn/p1/2871/2874/2884/145959.html) takes effect on **2027-01-01**. Document a genuine project-related research purpose and keep compliant invoices or receipts. Do not mislabel subscriptions as office supplies, charge paper editing, polishing, translation or revision to the grant, or disguise fund transfers as prepayments or deposits.
+
+**Year-end close.** Check seat requirements and your finance deadline, then confirm the tax-included quote and invoice date in writing. Allow time for approval and payment. Verify the invoice and file it with the acceptance records.
 
 ### Included Local Guides & Checklists
 - [Enterprise Corporate Bank Transfer & 3% VAT Special Fapiao Guide (ZH)](guides/chatgpt-corporate-bank-transfer-vat-invoice.md)
@@ -83,7 +76,7 @@ Finance teams at China subsidiaries (WFOEs), joint ventures, and universities ro
 ## 🤝 Online Tools & Compliant Billing
 
 Maintained by **[PayForGPT](https://payforgpt.com/)**:
-- **Verified Bulk Enterprise Policy**: **ChatGPT 20x from 5+ seats at ¥1,520/seat inclusive of 3% China VAT Special Fapiao** (`ChatGPT 20x 满 5 套起 ¥1,520/套含 3% 增值税专用发票`), supporting corporate bank transfer and stamped electronic contracts → [Corporate Procurement](https://payforgpt.com/qiye-caigou)
+- **[PayForGPT invoicing](https://payforgpt.com/invoices) (2026-12-19)** — Domestic China e-invoice (1% general / 3% VAT special invoice; tax-included total quoted separately before payment). Before payment, confirm the billing name, service category and invoice date in writing with **siuserxiaowei** on WeChat for invoicing and support. See [corporate procurement](https://payforgpt.com/qiye-caigou) for transfers and stamped contracts.
 - **Live Pricing Catalog**: Check real-time retail/small-team pricing at [PayForGPT Pricing](https://payforgpt.com/price) and [Gemini Pro / Ultra](https://payforgpt.com/gemini-pro).
 
 ### Compliance & Service Boundaries

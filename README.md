@@ -12,29 +12,26 @@
 
 **简体中文** | [繁體中文](README_ZH-TW.md) | [English](README_EN.md)
 
-[ChatGPT 充值与代充](https://payforgpt.com/) · [ChatGPT 国内开票](https://payforgpt.com/invoices) · [企业对公采购与 3% 专票](https://payforgpt.com/qiye-caigou) · [跨境税负对比计算器](https://payforgpt.com/tools/cross-border-tax-compare) · [三方比价与验收单生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator) · [关于 PayForGPT](https://payforgpt.com/about)
+[企业对公采购](https://payforgpt.com/qiye-caigou) · [高校科研报销](https://payforgpt.com/lab) · [开票说明](https://payforgpt.com/invoices)
 
 </div>
 
 ---
 
-> 最后更新：`2026-12-05` · 配套在线免费工具均支持**免登录、纯本地计算**，可直接导出 OA 审批附件与三方比价验收单。
+> 最后更新：`2026-12-19` · 配套在线免费工具均支持**免登录、纯本地计算**，可直接导出 OA 审批附件与三方比价验收单。
 
-<p align="center">
-  <img src="assets/01-zhihu-reimburse-3flow-flowchart.png" alt="海外 AI 订阅报销避坑：美元收据退单 vs 国内数电发票三流合一流程图" width="100%" />
-</p>
-<p align="center"><sub>图 1：海外美元收据常见财务退单路径 vs 国内正规数电发票“合同流、资金流、发票流”三流合一合规闭环</sub></p>
+**报销前先核对三份材料**　将采购合同的签约主体、服务期和金额，与付款回单的收款方、发票的销售方及价税合计逐项核对，另附交付记录。
 
 ---
 
 ## 目录
 
 - [一、为什么海外官网英文收据（Receipt / Invoice）常常被国内财务退单？](#一为什么海外官网英文收据receipt--invoice常常被国内财务退单)
-- [二、三层财税审核口径：内部报销 vs 税前扣除 vs 3% 进项抵扣](#二三层财税审核口径内部报销-vs-税前扣除-vs-6-进项抵扣)
+- [二、三层财税审核口径：内部报销 vs 税前扣除 vs 3% 进项抵扣](#二三层财税审核口径内部报销-vs-税前扣除-vs-3-进项抵扣)
 - [三、国内合规开票类目与红线（为什么严禁开“办公用品”）](#三国内合规开票类目与红线为什么严禁开办公用品)
 - [四、人民币发票金额与账号内美元 Invoice 不一致怎么向财务解释？](#四人民币发票金额与账号内美元-invoice-不一致怎么向财务解释)
 - [五、高校科研经费与研究生找导师报销 4 步闭环](#五高校科研经费与研究生找导师报销-4-步闭环)
-- [六、免费在线自检、3% 专票抵扣试算与文档生成工具](#六免费在线自检6-专票抵扣试算与文档生成工具)
+- [六、免费在线自检、3% 专票抵扣试算与文档生成工具](#六免费在线自检3-专票抵扣试算与文档生成工具)
 - [七、延伸阅读与 2026 完整专题矩阵（企业开票 + 多品类 + 港澳台）](#七延伸阅读与-2026-完整专题矩阵企业开票--多品类--港澳台)
 - [八、2026 实操专题扩展（GitHub Pages 同步可读）](#八2026-实操专题扩展github-pages-同步可读)
 - [🤝 Online Tools & Compliant Billing（在线免费工具与合规开票服务）](#-online-tools--compliant-billing在线免费工具与合规开票服务)
@@ -44,7 +41,7 @@
 
 ### 2026-12 口径更新与延伸入口
 
-> **2026-12 开票口径更新**：国内合规企业主体开具的增值税专用发票已统一为 **3% 小规模/小微企业增值税专用发票**（1–4 席数电普票 0 加点当天开；5 席起或企业/高校对公支持 3% 专票、对公转账与盖章合同），旧版“6% 专票”表述已停用。开票与企业采购请付款前加专线微信 `siuserxiaowei`（小伟）核对抬头与付款方式（普通个人订单核单与售后维持客服微信 `TokenBuddy`）。
+> **PayForGPT 开票与客服（2026-12-19）**　国内数电普票票面税率 1%，专票票面税率 3%，含票实付金额另行报价（付款前书面确认抬头、类目与开票时间）。采购、开票、核单与售后请联系微信 **siuserxiaowei（小伟）**。
 
 
 ## 一、为什么海外官网英文收据（Receipt / Invoice）常常被国内财务退单？
@@ -57,21 +54,17 @@
 
 ## 二、三层财税审核口径：内部报销 vs 税前扣除 vs 3% 进项抵扣
 
-<p align="center">
-  <img src="assets/02-zhihu-vat-normal-vs-special-matrix.png" alt="企业与工作室买 ChatGPT / Gemini：增值税普通发票（数电普票）vs 3% 增值税专用发票选型图" width="100%" />
-</p>
-<p align="center"><sub>图 2：小规模纳税人/高校零星报销（数电普票）vs 一般纳税人团队批量对公（3% 增值税专用发票）选型矩阵</sub></p>
+只需报销或入账时，可按单位要求申请 1% 数电普票。一般纳税人如需抵扣进项税，可申请 3% 专票，由财务核实抵扣条件。
 
 | 审核层级 | 核心解决的问题 | 常见合规票据 | 财务核查重点 |
 | :--- | :--- | :--- | :--- |
 | **1. 公司内部报销** | 核销员工垫付或预付款 | 国内数电增值税普通发票 / 专用发票 | 抬头与 18 位税号准确、付款流水与发票同额、附订阅生效截图 |
 | **2. 企业所得税税前扣除** | 计入研发费用或管理费用 | 国内数电普票 / 3% 专票 | 真实业务发生、与主营业务相关、合同/付款/验收闭环 |
-| **3. 增值税进项税抵扣** | 抵减一般纳税人销项税额 | **3% 增值税专用发票**（一般纳税人开具） | 购方为一般纳税人、用于应税项目、对公打款三流合一 |
+| **3. 增值税进项税抵扣** | 抵减一般纳税人销项税额 | **3% 增值税专用发票** | 购方为一般纳税人、用于应税项目、对公打款三流合一 |
 
-> **税点与 3% 专票净成本提醒**：采购前务必核对对方是否「仅开海外英文收据」「普票另收税点」或「事后不给补开」。在 **PayForGPT**（由正规国内开票主体开具数电发票）：
-> - **1–4 席及个人/公务卡垫付**：ChatGPT（Go / Plus / 5x / 20x）与 Gemini（Pro / Ultra 5x / 20x）支持开具中国大陆正规数电普票，实时价格见 [实时价格目录](https://payforgpt.com/price) 与 [Gemini 专区](https://payforgpt.com/gemini-pro)；
-> - **研发团队批量采购**：**ChatGPT 20x 满 5 套起 ¥1,520/套含 3% 增值税专用发票**，按 1.03 折算不含税净单价约 **¥1,475.73/套**、一般纳税人可抵扣进项税约 **¥44.27/套**，支持对公银行转账与电子签/盖章 PDF 采购合同。
-> - 完整对照见 [代充 ChatGPT / Gemini 开发票总指南](https://payforgpt.com/chatgpt-invoice-reimbursement) 与 [含票税点算账对比](https://payforgpt.com/ai-subscriptions/chatgpt-invoice-tax-point-zero-markup-comparison)。
+> **如何核对含票报价**　请先在[开票说明](https://payforgpt.com/invoices)核对票种，向客服索取书面报价。票面税率不能用来推算额外费用。
+>
+> 对可全额抵扣的 3% 专票，若含票报价为 `P`，则不含税金额约为 `P ÷ 1.03`，进项税额约为 `P − P ÷ 1.03`。实际抵扣以票面税额及财务审核为准。
 
 ---
 
@@ -104,7 +97,9 @@
 
 ## 五、高校科研经费与研究生找导师报销 4 步闭环
 
-1. **前置确认科目与信息办要求**：下单前问清楚院系科研秘书是否需要学校信息化办公室（网络中心）前置签字，以及课题经费卡偏好“技术服务费”“算力服务”还是“数据处理服务”。
+> **国家自然科学基金项目**　[国科金发诚〔2026〕764 号文](https://www.nsfc.gov.cn/p1/2871/2874/2884/145959.html)自 **2027-01-01** 起施行。支出须有与项目相关的真实科研用途，留存合规票据和验收材料。不得把订阅虚列为办公用品，不得列支论文润色、编辑、翻译或修改费用，也不得借预付、预存等方式变相转移项目资金。
+
+1. **前置确认科目与信息办要求**：下单前问清楚院系科研秘书是否需要学校信息化办公室（网络中心）前置签字，并按实际交付内容核实课题预算科目与开票类目。
 2. **公务卡留痕或院系对公**：个人垫付可将本人科研公务卡绑定支付宝付款，保留支付宝账单详情与银行卡消费记录；课题组大额批量采购直接走学校对公银行转账。
 3. **免密保护科研隐私**：账号常存有未发表论文、实验代码与基金申报书，**绝不交出账号密码或验证码**；若 ChatGPT 开通流程需按指引提供一次性临时 Session JSON，须确认系统不入库保存并在开通后于 ChatGPT「设置 → 安全」点击「退出所有设备」撤销旧会话。
 4. **备齐 4 件套交财务**：国内数电发票 + 公务卡/对公付款记录 + 科研采购说明/验收单 + 订阅生效截图。
@@ -138,14 +133,11 @@
 
 ## 七、延伸阅读与 2026 完整专题矩阵（企业开票 + 多品类 + 港澳台）
 
-<p align="center">
-  <img src="assets/03-b2b-december-closing-timeline.png" alt="2026 年 12 月企业与高校 AI 采购关账时间轴：4 步拿到当年数电发票" width="100%" />
-</p>
-<p align="center"><sub>图 3：2026 年 12 月企业 / 高校年底财务关账 4 步节点（建议提前预留 3–5 个工作日走对公审批与三流核验）</sub></p>
+**年底关账**　先核对财务截止日和席位需求，再书面确认含票报价与开票时间。按合同付款后，核验发票并归档验收记录。请为审批和转账预留时间。
 
 ### 0. 2026-12 最新实测指南、开票实务与模型对比（2026-12-05 新增）
 - [ChatGPT 开票必读：个人转账不能补开单位票，对公与公务卡合规开票指南](https://payforgpt.com/ai-subscriptions/chatgpt-personal-advance-reissue-domestic-vat-invoice-guide) — 明确员工个人垫付、公务卡与企业对公转账在三流合一及补开单位发票上的合规边界。
-- [12 月企业年底关账采购 AI 软件：当天开票、付款截止日与跨年分批开通清单](https://payforgpt.com/ai-subscriptions/december-year-end-budget-ai-procurement-same-day-invoice) — 年底关账付款截止日、数电发票开具节奏与跨年分批履约核对表。
+- [企业年底采购的开票说明与咨询入口](https://payforgpt.com/invoices) — 付款前请说明财务截止日，书面确认开票排期。
 - [企业跨年采购 ChatGPT：一次付款开票后的预付核对、分批开通台账与月末交接](https://payforgpt.com/ai-subscriptions/cross-year-ai-subscription-prepaid-invoice-accounting-guide) — 跨年服务期预付账款摊销、席位台账管理与月末财务交接要点。
 - [国自然与高校科研经费结题报销 ChatGPT、Gemini：发票品名与公务卡凭证清单](https://payforgpt.com/ai-subscriptions/nsfc-research-fund-chatgpt-gemini-invoice-category-guide) — 针对国自然与高校结题审计的合法开票品名、公务卡流水与验收留痕清单。
 - [企事业单位电子签采购 AI 订阅：OA 立项、签署授权、对公付款与逐席验收归档](https://payforgpt.com/ai-subscriptions/e-signature-contract-ai-subscription-oa-approval-guide) — 梳理电子签章合同授权、OA 立项、对公打款与逐席交付归档闭环。
@@ -159,7 +151,7 @@
 - [2026 年 12 月年底预算关账与跨年 AI 集中采购开票实操指南](https://payforgpt.com/ai-subscriptions/year-end-december-ai-budget-procurement-vat-invoice-guide) — 年底预算消化、跨年服务期合同与年底前开票截止节点实操。
 - [12 月 Codex 共享额度与 GPT-6.2 研发团队预算重算与 3% 专票指南](https://payforgpt.com/ai-subscriptions/december-codex-shared-usage-gpt-6-2-team-budget-vat-guide) — 研发团队 Codex 共享额度与 GPT-6.2 席位配置、预算重算及 3% 专票合规。
 - [Gemini 4 Neon／Google AI Ultra 与 Antigravity 企业采购合规开票指南](https://payforgpt.com/ai-subscriptions/gemini-4-neon-antigravity-enterprise-procurement-invoice-guide) — Gemini 4 Neon、Google AI Ultra 及 Antigravity 团队采购对公转账与合规开票方案。
-- [境外 AI 发票代扣代缴 6% 增值税与国内 3% 专票三流合一对比](https://payforgpt.com/ai-subscriptions/cross-border-ai-invoice-vat-withholding-vs-domestic-special-invoice) — 拆解境外无票／代扣代缴 6% 增值税与国内 3% 专票三流合一的税负与合规边界。
+- [境外 AI 发票代扣代缴增值税与国内 3% 专票三流合一对比](https://payforgpt.com/ai-subscriptions/cross-border-ai-invoice-vat-withholding-vs-domestic-special-invoice) — 拆解境外无票／代扣代缴增值税与国内 3% 专票三流合一的税负与合规边界。
 - [公司买 ChatGPT／Gemini 会计分录与高企研发加计扣除辅助账指南](https://payforgpt.com/ai-subscriptions/ai-subscription-accounting-entries-rd-super-deduction-guide) — AI 订阅费用记账科目、会计分录示例与高企研发费用加计扣除辅助账要点。
 - [高校国自然纵向横向课题买 ChatGPT／Gemini 报销科目与比价验收模板](https://payforgpt.com/ai-subscriptions/university-research-grant-ai-budget-categories-contract-template) — 覆盖国自然纵向与横向课题经费报销科目匹配、三方比价表与验收单规范。
 - [企业采购 Cursor／Claude／Midjourney／Copilot／Gemini／ChatGPT 开票与报销边界总览](https://payforgpt.com/ai-subscriptions/cross-platform-ai-tools-enterprise-invoice-reimbursement-hub) — 一文梳理主流跨平台 AI 工具的官方票据现状、国内开票与企业报销边界。
@@ -211,13 +203,13 @@
 
 | 业务场景 | 支付与票据支持 | 政策与直达入口 |
 | :--- | :--- | :--- |
-| **研发团队批量对公采购** | 对公银行转账 + 电子签/盖章采购合同 + **3% 增值税专用发票** | **ChatGPT 20x 满 5 套起 ¥1,520/套含 3% 增值税专用发票** → [企业对公采购专区](https://payforgpt.com/qiye-caigou) |
-| **个人 / 小团队 / 科研公务卡垫付** | 支付宝实名支付 / 人工对公转账 + 中国大陆正规数电普票 / 专票 | 实时目录报价与方案见 → [实时价格目录](https://payforgpt.com/price) · [Gemini Pro / Ultra](https://payforgpt.com/gemini-pro) |
+| **研发团队批量对公采购** | 对公银行转账 + 电子签/盖章采购合同 + **3% 增值税专用发票** | 含票实付金额另行报价，请在付款前书面确认 → [企业对公采购专区](https://payforgpt.com/qiye-caigou) |
+| **个人 / 小团队 / 科研公务卡垫付** | 支付宝实名支付 / 人工对公转账 + 中国大陆正规数电普票 / 专票 | 商品目录仅供选型，含票金额以书面报价为准 → [实时价格目录](https://payforgpt.com/price) · [Gemini Pro / Ultra](https://payforgpt.com/gemini-pro) |
 | **免费 B2B 财税与比价自检工具** | 免登录、零上传、纯浏览器本地计算 | [3% 专票试算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [跨境税负对比](https://payforgpt.com/tools/cross-border-tax-compare) · [比价验收生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator) |
 
 > **合规与透明边界说明**：
 > - **独立第三方定位**：[PayForGPT](https://payforgpt.com/) 为独立第三方数字订阅与订单履约支持服务站（非 OpenAI、Google 或 Anthropic 官方），与名称近似的其他网站无任何关联。
-> - **支付与发票边界**：仅支持**支付宝（Alipay）**与**中国大陆企业对公/人工银行转账**（**不支持微信支付，不支持 USDT 等加密货币**）；开具中国大陆正规数电增值税普通发票或 **3% 增值税专用发票**（完整对公与开票资料可登录工作台后联系专属客服微信索取）。
+> - **支付与发票边界**：仅支持**支付宝（Alipay）**与**中国大陆企业对公/人工银行转账**（**不支持微信支付，不支持 USDT 等加密货币**）；如需对公与开票资料，请联系微信 **siuserxiaowei（小伟）**。
 > - **库存边界**：当前支持 ChatGPT 与 Gemini 订阅履约与开票，**暂无 Claude Pro 自动发货库存**。
 > - **退款政策边界**：常规订单遵循**充值失败全额退款**；Gemini 土耳其区订阅遵循**质保订阅，非违规掉订阅按剩余天数按比例退款，封号不换**。完整条款请查阅 [PayForGPT 退款政策](https://payforgpt.com/refund)。
 > - **免责声明**：本手册仅为企业行政、研发团队与高校师生整理的一般性流程参考，不构成正式税务或法律意见。具体报销入账科目、企业所得税税前扣除及增值税进项税额抵扣，请以贵单位财务制度及主管税务机关要求为准。

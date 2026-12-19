@@ -11,7 +11,7 @@
 
 [简体中文](README.md) | **繁體中文** | [English](README_EN.md)
 
-[企業對公採購與 3% 專票](https://payforgpt.com/qiye-caigou) · [內地開票報銷指南](https://payforgpt.com/chatgpt-invoice-reimbursement) · [3% 專票抵扣試算器](https://payforgpt.com/qiye-caigou#procurement-calculator) · [跨境稅負對比計算器](https://payforgpt.com/tools/cross-border-tax-compare) · [三方比價與驗收單生成器](https://payforgpt.com/tools/procurement-bid-acceptance-generator)
+[企業對公採購](https://payforgpt.com/qiye-caigou) · [高校科研報銷](https://payforgpt.com/lab) · [開票說明](https://payforgpt.com/invoices)
 
 </div>
 
@@ -23,19 +23,13 @@
 2. **匯率差與三單金額不符**：境外信用卡美元扣款含手續費與匯差，常與內地報銷單人民幣金額對不上。
 3. **缺少內地公對公轉帳與採購合同閉環**：內地子公司（外商獨資 WFOE／合資主體）與高校實驗室大額採購普遍要求「合同流、資金流、發票流」三流合一。
 
-<p align="center">
-  <img src="assets/01-zhihu-reimburse-3flow-flowchart.png" alt="海外美元收據退單 vs 中國大陸數電發票三流合一流程圖" width="100%" />
-</p>
-<p align="center"><sub>圖 1：海外美元收據退件痛點 vs 中國大陸正規數電發票三流合一合規路徑</sub></p>
+**報帳前先核對三份資料**　將採購合同的簽約主體、服務期和金額，與付款回單的收款方、發票的銷售方及價稅合計逐項核對，另附交付紀錄。
 
 ---
 
 ## 二、內地數電普票 vs 3% 增值稅專用發票選型對照
 
-<p align="center">
-  <img src="assets/02-zhihu-vat-normal-vs-special-matrix.png" alt="中國大陸增值稅普通發票 vs 3% 增值稅專用發票選型矩陣" width="100%" />
-</p>
-<p align="center"><sub>圖 2：小規模納稅人／個人零星報銷（數電普票）vs 一般納稅人研發團隊對公採購（3% 專票）</sub></p>
+只需報帳或入帳時，可依單位要求申請 1% 數電普票。一般納稅人如需抵扣進項稅，可申請 3% 專票，由財務核實抵扣條件。
 
 | 審核層級 | 適用場景 | 建議票種 | 內地財務核查重點 |
 | :--- | :--- | :--- | :--- |
@@ -51,10 +45,9 @@
 - **絕對紅線**：嚴禁套開「辦公用品／耗材／餐飲」等與真實業務不符之品名。
 - **港澳台主體專區提醒**：若您的付款與報帳主體位於**香港、澳門或台灣**（如香港信用卡被拒、MPay、台灣填統編與 5% 營業稅），建議直接對照姐妹倉庫 [hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026) 與 [香港及澳門公司採購 ChatGPT 與大灣區內地發票對接指南](https://payforgpt.com/zh-hant/region/hong-kong-macau-company-chatgpt-procurement-guide)。
 
-<p align="center">
-  <img src="assets/03-b2b-december-closing-timeline.png" alt="2026 年 12 月內地企業與高校 AI 採購關帳時間軸" width="100%" />
-</p>
-<p align="center"><sub>圖 3：年底關帳 4 步節奏（建議提前預留 3–5 個工作天完成內地對公轉帳與開票核驗）</sub></p>
+> **國家自然科學基金項目**　[國科金發誠〔2026〕764 號文](https://www.nsfc.gov.cn/p1/2871/2874/2884/145959.html)自 **2027-01-01** 起施行。支出須有與項目相關的真實科研用途及合規票據。不得把訂閱虛列為辦公用品，不得列支論文潤色、編輯、翻譯或修改費用，也不得以預付或預存等方式變相轉移項目資金。
+
+**年底關帳**　先核對財務截止日和席位需求，再書面確認含票報價與開票時間。按合同付款後，核驗發票並歸檔驗收紀錄。請為審批和轉帳預留時間。
 
 ---
 
@@ -80,7 +73,7 @@
 ## 🤝 Online Tools & Compliant Billing（線上工具與內地合規開票服務）
 
 本手冊由 **[PayForGPT](https://payforgpt.com/)** 持續維護：
-- **企業批量採購公開政策**：**ChatGPT 20x 滿 5 套起 ¥1,520/套含 3% 增值稅專用發票**，支援中國大陸公對公銀行轉帳與蓋章電子採購合同 → [企業對公採購專區](https://payforgpt.com/qiye-caigou)
+- **[PayForGPT 開票說明](https://payforgpt.com/invoices)（2026-12-19）**　國內數電普票票面稅率 1%，專票票面稅率 3%，含票實付金額另行報價（付款前書面確認抬頭、類目與開票時間）。開票與客服微信 **siuserxiaowei（小伟）**。企業對公轉帳與蓋章合同請洽[企業採購專區](https://payforgpt.com/qiye-caigou)。
 - **即時價格目錄**：個人／小團隊與 Gemini 方案最新報價請見 [即時價格目錄](https://payforgpt.com/price) 及 [Gemini Pro / Ultra](https://payforgpt.com/gemini-pro)。
 
 > **透明與合規邊界**：
