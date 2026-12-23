@@ -5,9 +5,9 @@
 **面向国内研发团队、一般纳税人企业财务、行政采购及高校科研课题组，系统梳理 ChatGPT（Go / Plus / Pro 5x / Pro 20x & Codex）与 Gemini（Gemini Pro / Google AI Ultra 5x / 20x）采购中的票据合规边界、数电普票与 3% 专票抵扣算账、三流合一尽调、员工离职账号治理与 OA 报销附言模板**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide?color=0f766e&label=Release)](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide/releases)
-[![Last Commit](https://img.shields.io/github/last-commit/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide?color=2563eb)](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide/commits/main)
-[![GitHub Stars](https://img.shields.io/github/stars/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide?style=flat&color=f59e0b)](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide/stargazers)
+[![Release](https://img.shields.io/github/v/release/payforgpt/chatgpt-china-invoice-reimbursement-guide?color=0f766e&label=Release)](https://github.com/payforgpt/chatgpt-china-invoice-reimbursement-guide/releases)
+[![Last Commit](https://img.shields.io/github/last-commit/payforgpt/chatgpt-china-invoice-reimbursement-guide?color=2563eb)](https://github.com/payforgpt/chatgpt-china-invoice-reimbursement-guide/commits/main)
+[![GitHub Stars](https://img.shields.io/github/stars/payforgpt/chatgpt-china-invoice-reimbursement-guide?style=flat&color=f59e0b)](https://github.com/payforgpt/chatgpt-china-invoice-reimbursement-guide/stargazers)
 [![Guides](https://img.shields.io/badge/Guides-5%20篇深度专题%20%2B%202%20套报销清单-10b981.svg)](#八2026-实操专题扩展github-pages-同步可读)
 
 **简体中文** | [繁體中文](README_ZH-TW.md) | [English](README_EN.md)
@@ -220,11 +220,11 @@
 
 | 开源仓库 | 核心定位 | 适合人群 | 在线阅读（GitHub Pages） |
 | :--- | :--- | :--- | :--- |
-| **[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)**（本仓库） | 2026 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票全量自查手册 | 一般纳税人企业财务、小规模/工作室、高校师生 | [打开网页版](https://payforgpt.github.io/chatgpt-china-invoice-reimbursement-guide/) |
-| **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/siuserxiaowei/chatgpt-china-enterprise-reimbursement-kit)** | OA 报销附言、会计分录、高校比价验收模板库 + Python 3% 专票税负试算 CLI | 企业行政、研发负责人、高校科研助理 | [打开网页版](https://payforgpt.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
-| **[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)** | 2026 港澳台繁體 + 香港英文 ChatGPT & Gemini 付款與報帳實戰手冊 | 香港/澳門/台灣個人與大灣區跨境團隊 | [打開網頁版](https://payforgpt.github.io/hk-macau-chatgpt-guide-2026/) |
-| **[chatgpt-env-pow-doctor](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor)** | 零依赖 Node.js / Python CLI + Agent Skill：实测 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 风险与节点延迟 | 开发者、港澳台与内地重度 AI 用户 | [打开仓库](https://github.com/siuserxiaowei/chatgpt-env-pow-doctor) |
-| **[ai-subscription-codex-invoice-handbook](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook)** | 2026 AI 订阅档位、Codex CLI 配置模板、国内 3% 专票核对与港澳台排障速查手册 | 终端开发者、技术负责人、企业采购 | [打开仓库](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook) |
+| **[chatgpt-china-invoice-reimbursement-guide](https://github.com/payforgpt/chatgpt-china-invoice-reimbursement-guide)**（本仓库） | 2026 国内企业与高校科研 ChatGPT & Gemini 采购报销与合规开票全量自查手册 | 一般纳税人企业财务、小规模/工作室、高校师生 | [打开网页版](https://payforgpt.github.io/chatgpt-china-invoice-reimbursement-guide/) |
+| **[chatgpt-china-enterprise-reimbursement-kit](https://github.com/payforgpt/chatgpt-china-enterprise-reimbursement-kit)** | OA 报销附言、会计分录、高校比价验收模板库 + Python 3% 专票税负试算 CLI | 企业行政、研发负责人、高校科研助理 | [打开网页版](https://payforgpt.github.io/chatgpt-china-enterprise-reimbursement-kit/) |
+| **[hk-macau-chatgpt-guide-2026](https://github.com/payforgpt/hk-macau-chatgpt-guide-2026)** | 2026 港澳台繁體 + 香港英文 ChatGPT & Gemini 付款與報帳實戰手冊 | 香港/澳門/台灣個人與大灣區跨境團隊 | [打開網頁版](https://payforgpt.github.io/hk-macau-chatgpt-guide-2026/) |
+| **[chatgpt-env-pow-doctor](https://github.com/payforgpt/chatgpt-env-pow-doctor)** | 零依赖 Node.js / Python CLI + Agent Skill：实测 ChatGPT / Codex / Gemini 降智 PoW、IP/ASN 风险与节点延迟 | 开发者、港澳台与内地重度 AI 用户 | [打开仓库](https://github.com/payforgpt/chatgpt-env-pow-doctor) |
+| **[ai-subscription-codex-invoice-handbook](https://github.com/payforgpt/ai-subscription-codex-invoice-handbook)** | 2026 AI 订阅档位、Codex CLI 配置模板、国内 3% 专票核对与港澳台排障速查手册 | 终端开发者、技术负责人、企业采购 | [打开仓库](https://github.com/payforgpt/ai-subscription-codex-invoice-handbook) |
 
 ---
 
@@ -232,10 +232,10 @@
 
 仓库配置了 GitHub Actions 每周一自动校验核心工具链接与本地指南完整性，最新巡检报告见 [`HEALTH.md`](HEALTH.md)。
 
-<a href="https://star-history.com/#siuserxiaowei/chatgpt-china-invoice-reimbursement-guide&Date">
+<a href="https://star-history.com/#payforgpt/chatgpt-china-invoice-reimbursement-guide&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-invoice-reimbursement-guide&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-invoice-reimbursement-guide&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=siuserxiaowei/chatgpt-china-invoice-reimbursement-guide&type=Date" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=payforgpt/chatgpt-china-invoice-reimbursement-guide&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=payforgpt/chatgpt-china-invoice-reimbursement-guide&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=payforgpt/chatgpt-china-invoice-reimbursement-guide&type=Date" width="100%" />
   </picture>
 </a>
