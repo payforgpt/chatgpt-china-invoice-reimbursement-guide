@@ -1,38 +1,38 @@
 # Daily Link Health & Freshness Status
 
-- **Last verified**: `2027-01-01 09:26:25 +08:00`
+- **Last verified**: `2027-01-02 09:17:33 +08:00`
 - **Checked URLs**: `30/30` returned HTTP 200
 - **Automation**: GitHub Actions daily scheduled health check (`daily-health-check.yml`)
 
 | URL | HTTP Status | Latency (ms) |
 |---|---:|---:|
-| `https://payforgpt.com/` | 200 OK | 875 |
-| `https://payforgpt.com/ai-subscriptions/2027-q1-enterprise-ai-budget-proposal-template-guide` | 200 OK | 780 |
-| `https://payforgpt.com/ai-subscriptions/ai-subscription-accounting-entries-rd-super-deduction-guide` | 200 OK | 1123 |
-| `https://payforgpt.com/ai-subscriptions/chatgpt-invoice-amount-vs-openai-invoice-difference` | 200 OK | 789 |
-| `https://payforgpt.com/ai-subscriptions/chatgpt-invoice-reimbursement-rejected-fix-guide` | 200 OK | 761 |
-| `https://payforgpt.com/ai-subscriptions/chatgpt-personal-advance-reissue-domestic-vat-invoice-guide` | 200 OK | 800 |
-| `https://payforgpt.com/ai-subscriptions/chatgpt-reimbursement-memo-approval-note-templates` | 200 OK | 804 |
-| `https://payforgpt.com/ai-subscriptions/claude-pro-claude-code-enterprise-invoice-procurement-guide` | 200 OK | 803 |
-| `https://payforgpt.com/ai-subscriptions/codex-pro-20x-dev-team-three-flow-invoice-guide` | 200 OK | 773 |
-| `https://payforgpt.com/ai-subscriptions/company-ai-account-offboarding-governance-guide` | 200 OK | 334 |
-| `https://payforgpt.com/ai-subscriptions/cross-border-ai-invoice-vat-withholding-vs-domestic-special-invoice` | 200 OK | 793 |
-| `https://payforgpt.com/ai-subscriptions/cross-border-ecommerce-mcn-chatgpt-team-invoice-guide` | 200 OK | 338 |
-| `https://payforgpt.com/ai-subscriptions/cross-platform-ai-tools-enterprise-invoice-reimbursement-hub` | 200 OK | 313 |
-| `https://payforgpt.com/ai-subscriptions/cross-year-ai-subscription-prepaid-invoice-accounting-guide` | 200 OK | 772 |
-| `https://payforgpt.com/ai-subscriptions/december-codex-shared-usage-gpt-6-2-team-budget-vat-guide` | 200 OK | 331 |
-| `https://payforgpt.com/ai-subscriptions/e-signature-contract-ai-subscription-oa-approval-guide` | 200 OK | 775 |
-| `https://payforgpt.com/ai-subscriptions/enterprise-ai-procurement-proposal-budget-template` | 200 OK | 321 |
-| `https://payforgpt.com/ai-subscriptions/enterprise-ai-vendor-due-diligence-three-flow-checklist` | 200 OK | 338 |
-| `https://payforgpt.com/ai-subscriptions/gemini-4-neon-antigravity-enterprise-procurement-invoice-guide` | 200 OK | 337 |
-| `https://payforgpt.com/ai-subscriptions/gemini-pro-ultra-enterprise-procurement-invoice-guide` | 200 OK | 367 |
+| `https://payforgpt.com/` | 200 OK | 915 |
+| `https://payforgpt.com/ai-subscriptions/2027-q1-enterprise-ai-budget-proposal-template-guide` | 200 OK | 793 |
+| `https://payforgpt.com/ai-subscriptions/ai-subscription-accounting-entries-rd-super-deduction-guide` | 200 OK | 819 |
+| `https://payforgpt.com/ai-subscriptions/chatgpt-invoice-amount-vs-openai-invoice-difference` | 200 OK | 814 |
+| `https://payforgpt.com/ai-subscriptions/chatgpt-invoice-reimbursement-rejected-fix-guide` | 200 OK | 350 |
+| `https://payforgpt.com/ai-subscriptions/chatgpt-personal-advance-reissue-domestic-vat-invoice-guide` | 200 OK | 761 |
+| `https://payforgpt.com/ai-subscriptions/chatgpt-reimbursement-memo-approval-note-templates` | 200 OK | 788 |
+| `https://payforgpt.com/ai-subscriptions/claude-pro-claude-code-enterprise-invoice-procurement-guide` | 200 OK | 779 |
+| `https://payforgpt.com/ai-subscriptions/codex-pro-20x-dev-team-three-flow-invoice-guide` | 200 OK | 770 |
+| `https://payforgpt.com/ai-subscriptions/company-ai-account-offboarding-governance-guide` | 200 OK | 765 |
+| `https://payforgpt.com/ai-subscriptions/cross-border-ai-invoice-vat-withholding-vs-domestic-special-invoice` | 200 OK | 1808 |
+| `https://payforgpt.com/ai-subscriptions/cross-border-ecommerce-mcn-chatgpt-team-invoice-guide` | 200 OK | 301 |
+| `https://payforgpt.com/ai-subscriptions/cross-platform-ai-tools-enterprise-invoice-reimbursement-hub` | 200 OK | 318 |
+| `https://payforgpt.com/ai-subscriptions/cross-year-ai-subscription-prepaid-invoice-accounting-guide` | 200 OK | 317 |
+| `https://payforgpt.com/ai-subscriptions/december-codex-shared-usage-gpt-6-2-team-budget-vat-guide` | 200 OK | 357 |
+| `https://payforgpt.com/ai-subscriptions/e-signature-contract-ai-subscription-oa-approval-guide` | 200 OK | 746 |
+| `https://payforgpt.com/ai-subscriptions/enterprise-ai-procurement-proposal-budget-template` | 200 OK | 340 |
+| `https://payforgpt.com/ai-subscriptions/enterprise-ai-vendor-due-diligence-three-flow-checklist` | 200 OK | 331 |
+| `https://payforgpt.com/ai-subscriptions/gemini-4-neon-antigravity-enterprise-procurement-invoice-guide` | 200 OK | 315 |
+| `https://payforgpt.com/ai-subscriptions/gemini-pro-ultra-enterprise-procurement-invoice-guide` | 200 OK | 330 |
 | `https://payforgpt.com/ai-subscriptions/high-tech-rd-expense-super-deduction-chatgpt-invoice-guide` | 200 OK | 315 |
-| `https://payforgpt.com/ai-subscriptions/hk-company-mainland-entity-chatgpt-invoice-reimbursement-guide` | 200 OK | 773 |
-| `https://payforgpt.com/ai-subscriptions/nsfc-research-fund-chatgpt-gemini-invoice-category-guide` | 200 OK | 308 |
-| `https://payforgpt.com/ai-subscriptions/small-scale-taxpayer-studio-chatgpt-invoice-guide` | 200 OK | 766 |
-| `https://payforgpt.com/ai-subscriptions/state-owned-hospital-law-firm-chatgpt-procurement-invoice-guide` | 200 OK | 782 |
-| `https://payforgpt.com/ai-subscriptions/university-research-grant-ai-budget-categories-contract-template` | 200 OK | 780 |
-| `https://payforgpt.com/ai-subscriptions/university-research-grant-chatgpt-reimbursement-guide` | 200 OK | 301 |
-| `https://payforgpt.com/ai-subscriptions/year-end-december-ai-budget-procurement-vat-invoice-guide` | 200 OK | 322 |
-| `https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-claude-fable-5-2-opus-5-5-guide-2026` | 200 OK | 324 |
-| `https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-gemini-4-neon-carbon-guide-2026` | 200 OK | 348 |
+| `https://payforgpt.com/ai-subscriptions/hk-company-mainland-entity-chatgpt-invoice-reimbursement-guide` | 200 OK | 784 |
+| `https://payforgpt.com/ai-subscriptions/nsfc-research-fund-chatgpt-gemini-invoice-category-guide` | 200 OK | 758 |
+| `https://payforgpt.com/ai-subscriptions/small-scale-taxpayer-studio-chatgpt-invoice-guide` | 200 OK | 777 |
+| `https://payforgpt.com/ai-subscriptions/state-owned-hospital-law-firm-chatgpt-procurement-invoice-guide` | 200 OK | 316 |
+| `https://payforgpt.com/ai-subscriptions/university-research-grant-ai-budget-categories-contract-template` | 200 OK | 337 |
+| `https://payforgpt.com/ai-subscriptions/university-research-grant-chatgpt-reimbursement-guide` | 200 OK | 296 |
+| `https://payforgpt.com/ai-subscriptions/year-end-december-ai-budget-procurement-vat-invoice-guide` | 200 OK | 312 |
+| `https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-claude-fable-5-2-opus-5-5-guide-2026` | 200 OK | 342 |
+| `https://payforgpt.com/blog/gpt-6-2-astra-sol-vs-gemini-4-neon-carbon-guide-2026` | 200 OK | 356 |
